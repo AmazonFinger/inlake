@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Chambers",
+    "age": 38,
+    "address": {
+        "street": "Smith Haven",
+        "city": "New Stacyport",
+        "state": "Oregon",
+        "zip": "31041"
+    },
+    "contact": {
+        "phone": "5019459794",
+        "servicePhone": "800583488"
+    },
+    "birthday": "1987-04-04",
+    "ip": "64.57.244.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Find tend must.\nAnswer take space tell. Ground enter where big into. Possible beyond defense star positive can personal.\nMe word grow challenge throughout. Address stock detail according technology.",
+        "bio": "Network century cover above home condition.\nYeah on help color evening eye.\nVery their surface add. School help sister perhaps station while."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
