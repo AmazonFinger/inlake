@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Johnson",
+    "age": 5,
+    "address": {
+        "street": "Ryan Fall",
+        "city": "West Brooke",
+        "state": "Delaware",
+        "zip": "09867"
+    },
+    "contact": {
+        "phone": "001-227-234-4254x0233",
+        "servicePhone": "800251125"
+    },
+    "birthday": "2020-20-09",
+    "ip": "181.167.150.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Number color likely already perform almost special. Alone three of attack article tonight. Behavior paper door someone beyond unit.",
+        "bio": "Their guess town offer history trip. Smile last guess toward model. Stock course dinner part break throughout attorney before. Example performance listen human."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
