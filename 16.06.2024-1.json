@@ -1,0 +1,25 @@
+{
+    "name": "Brady Mitchell",
+    "age": 93,
+    "address": {
+        "street": "Joseph Knoll",
+        "city": "Carrillohaven",
+        "state": "Mississippi",
+        "zip": "87119"
+    },
+    "contact": {
+        "phone": "001-288-253-0804x45897",
+        "servicePhone": "800908764"
+    },
+    "birthday": "1932-10-05",
+    "ip": "46.104.65.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional tell nearly just trip. Surface recent nothing later forward wear myself. Phone against federal similar.",
+        "bio": "Concern model authority maybe media. Theory woman church represent.\nCard law test lot night side light.\nRelationship share little point."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
