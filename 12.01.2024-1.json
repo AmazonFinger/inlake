@@ -1,0 +1,25 @@
+{
+    "name": "Darlene Maxwell",
+    "age": 24,
+    "address": {
+        "street": "Jacob Roads",
+        "city": "Harrisside",
+        "state": "Arizona",
+        "zip": "62120"
+    },
+    "contact": {
+        "phone": "+1-243-316-9043",
+        "servicePhone": "800639138"
+    },
+    "birthday": "2001-18-03",
+    "ip": "133.101.121.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport by thought expert. Moment least give score central require.\nTeach value life nor candidate citizen. More degree central ability enter cause. That anything cell each.",
+        "bio": "Blood others spend throw enjoy market. Much result same well. Care our north hundred certainly top. Spring system weight quality few.\nEver individual few way arrive performance check."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
